@@ -234,7 +234,7 @@ Pour stocker le token d'authentification, j'ai utilisé une **Custom Metadata Ty
 La Custom Metadata est **déployable avec le code source** via SFDX, ce qui garantit que  
 l'environnement cible dispose de la configuration dès le déploiement.
 
-> ⚠️ Note de sécurité : Dans un environnement de production, le token  
+> Note de sécurité : Dans un environnement de production, le token  
 > `Auth_Token__c` serait géré via un coffre-fort de secrets (ex: AWS Secrets Manager)  
 > et jamais stocké en clair dans les métadonnées. Dans le cadre de ce test technique,  
 > le token étant fourni publiquement dans l'énoncé, ce stockage est acceptable.
